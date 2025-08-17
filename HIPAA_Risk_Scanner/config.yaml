@@ -1,0 +1,11 @@
+targets:
+  - 192.168.1.10
+  - 192.168.1.20
+ssh_user: admin
+ssh_pass: password
+ssh_key: null  # or path to private key file
+software_list:
+  - name: openssh
+    version: 8.0
+  - name: apache
+    version: 2.4.49
